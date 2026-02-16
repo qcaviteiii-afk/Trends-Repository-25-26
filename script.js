@@ -1,0 +1,1 @@
+document.getElementById("button").addEventListener("click", function() {alert("I'm 20 years old🔥")})
